@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:01:44+09:00",
+ "updated": "2026-11-29T10:49:03+09:00",
  "postings": [
   {
    "id": "js-107336",
@@ -72,26 +72,6 @@
    ],
    "cg": 1251,
    "size": "대기업"
-  },
-  {
-   "id": "srm-55546086",
-   "source": "saramin",
-   "company": "동구바이오제약",
-   "title": "동구바이오제약 부문별 수시채용 모집(신입&amp;경력)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55546086",
-   "start": "",
-   "end": "2026-11-29",
-   "jobs": []
-  },
-  {
-   "id": "srm-55546065",
-   "source": "saramin",
-   "company": "동구바이오제약",
-   "title": "동구바이오제약 생산,공장 부문 수시채용 모집(신입&amp;경력)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55546065",
-   "start": "",
-   "end": "2026-11-29",
-   "jobs": []
   },
   {
    "id": "js-107277",
@@ -390,6 +370,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55632556",
+   "source": "saramin",
+   "company": "한국제이엑스금속",
+   "title": "제조 신입사원 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55632556",
+   "start": "",
+   "end": "2026-11-30",
+   "jobs": []
+  },
+  {
    "id": "js-107247",
    "source": "jasoseol",
    "company": "한국필립모리스",
@@ -402,6 +392,16 @@
    ],
    "cg": 4764,
    "size": "중견"
+  },
+  {
+   "id": "srm-55643694",
+   "source": "saramin",
+   "company": "한양이엔지",
+   "title": "[우주방산 사업부] 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55643694",
+   "start": "",
+   "end": "2026-11-30",
+   "jobs": []
   },
   {
    "id": "js-107255",
@@ -632,21 +632,21 @@
    "jobs": []
   },
   {
-   "id": "srm-55657112",
-   "source": "saramin",
-   "company": "아트리움컨설턴트",
-   "title": "2026년 하반기 각 부문 신입·경력사원 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657112",
-   "start": "",
-   "end": "2026-12-03",
-   "jobs": []
-  },
-  {
    "id": "srm-55604753",
    "source": "saramin",
    "company": "인텔리안테크놀로지스",
    "title": "인텔리안테크놀로지스 생산직 신입 공채",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55604753",
+   "start": "",
+   "end": "2026-12-03",
+   "jobs": []
+  },
+  {
+   "id": "srm-55631252",
+   "source": "saramin",
+   "company": "지오시스템리서치",
+   "title": "(주)지오시스템리서치 2027 정기 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631252",
    "start": "",
    "end": "2026-12-03",
    "jobs": []
@@ -927,16 +927,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55682416",
-   "source": "saramin",
-   "company": "케이에이디에스",
-   "title": "식품회사 회계팀 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55682416",
-   "start": "",
-   "end": "2026-12-06",
-   "jobs": []
-  },
-  {
    "id": "js-107361",
    "source": "jasoseol",
    "company": "테크젠",
@@ -987,16 +977,6 @@
    ],
    "cg": 3762,
    "size": "중견"
-  },
-  {
-   "id": "srm-55627156",
-   "source": "saramin",
-   "company": "한국콜마",
-   "title": "[한국콜마] 26년 11월 경력/신입사원 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55627156",
-   "start": "",
-   "end": "2026-12-06",
-   "jobs": []
   },
   {
    "id": "js-107377",
@@ -1050,6 +1030,16 @@
    ],
    "cg": 8049,
    "size": "기타"
+  },
+  {
+   "id": "srm-55534852",
+   "source": "saramin",
+   "company": "모트렉스이에프엠",
+   "title": "2026년 모트렉스이에프엠㈜ 신입/경력사원 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55534852",
+   "start": "",
+   "end": "2026-12-07",
+   "jobs": []
   },
   {
    "id": "js-107399",
@@ -1364,6 +1354,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55681507",
+   "source": "saramin",
+   "company": "알에스코리아",
+   "title": "기술영업 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681507",
+   "start": "",
+   "end": "2026-12-13",
+   "jobs": []
+  },
+  {
    "id": "lk-367116",
    "source": "linkareer",
    "company": "에프앤자산평가",
@@ -1468,16 +1468,6 @@
    "size": "기타"
   },
   {
-   "id": "srm-55669528",
-   "source": "saramin",
-   "company": "(유)대솔아이엔티",
-   "title": "유한책임회사 대솔아이엔티 영업구매팀 구매/자재 신입사원 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55669528",
-   "start": "",
-   "end": "2026-12-16",
-   "jobs": []
-  },
-  {
    "id": "lk-367161",
    "source": "linkareer",
    "company": "팀모먼트",
@@ -1485,6 +1475,16 @@
    "url": "https://linkareer.com/activity/367161",
    "start": "",
    "end": "2026-12-16",
+   "jobs": []
+  },
+  {
+   "id": "srm-55619848",
+   "source": "saramin",
+   "company": "단일시스켐",
+   "title": "단일그룹 2026년 하반기 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55619848",
+   "start": "",
+   "end": "2026-12-18",
    "jobs": []
   },
   {
@@ -1515,6 +1515,16 @@
    "url": "https://linkareer.com/activity/367378",
    "start": "",
    "end": "2026-12-21",
+   "jobs": []
+  },
+  {
+   "id": "srm-55654435",
+   "source": "saramin",
+   "company": "모든",
+   "title": "2027년 정기 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55654435",
+   "start": "",
+   "end": "2026-12-23",
    "jobs": []
   },
   {
@@ -1626,6 +1636,16 @@
    ],
    "cg": 4023,
    "size": "중견"
+  },
+  {
+   "id": "srm-55484072",
+   "source": "saramin",
+   "company": "코세스",
+   "title": "2026 코세스 하반기 각 부문 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55484072",
+   "start": "",
+   "end": "2027-01-05",
+   "jobs": []
   },
   {
    "id": "js-107288",
