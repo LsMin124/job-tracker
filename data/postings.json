@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:44:26+09:00",
+ "updated": "2026-12-06T11:00:10+09:00",
  "postings": [
   {
    "id": "js-107348",
@@ -189,11 +189,11 @@
    "size": "기타"
   },
   {
-   "id": "srm-55534852",
+   "id": "srm-55731419",
    "source": "saramin",
-   "company": "모트렉스이에프엠",
-   "title": "2026년 모트렉스이에프엠㈜ 신입/경력사원 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55534852",
+   "company": "밀양시시설관리공단",
+   "title": "밀양시시설관리공단 직원 공개 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731419",
    "start": "",
    "end": "2026-12-07",
    "jobs": []
@@ -287,6 +287,16 @@
    "size": "기타"
   },
   {
+   "id": "srm-55703383",
+   "source": "saramin",
+   "company": "한양이엔지",
+   "title": "[우주방산 사업부] 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703383",
+   "start": "",
+   "end": "2026-12-07",
+   "jobs": []
+  },
+  {
    "id": "lk-368635",
    "source": "linkareer",
    "company": "EY한영",
@@ -312,11 +322,51 @@
    "size": "기타"
   },
   {
-   "id": "srm-55753072",
-   "source": "saramin",
+   "id": "lk-369195",
+   "source": "linkareer",
    "company": "현대모비스",
-   "title": "상권 및 대리점 관리 (경남 진주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753072",
+   "title": "[현대모비스] 물류지원 (울산 북구)",
+   "url": "https://linkareer.com/activity/369195",
+   "start": "",
+   "end": "2026-12-08",
+   "jobs": []
+  },
+  {
+   "id": "lk-369193",
+   "source": "linkareer",
+   "company": "현대모비스",
+   "title": "[현대모비스] 상권 및 대리점 관리 (경남 진주)",
+   "url": "https://linkareer.com/activity/369193",
+   "start": "",
+   "end": "2026-12-08",
+   "jobs": []
+  },
+  {
+   "id": "lk-369189",
+   "source": "linkareer",
+   "company": "현대모비스",
+   "title": "[현대모비스] 영업지원 (부산 연제)",
+   "url": "https://linkareer.com/activity/369189",
+   "start": "",
+   "end": "2026-12-08",
+   "jobs": []
+  },
+  {
+   "id": "lk-369187",
+   "source": "linkareer",
+   "company": "현대모비스",
+   "title": "[현대모비스] 소방/안전관리 (경남 양산)",
+   "url": "https://linkareer.com/activity/369187",
+   "start": "",
+   "end": "2026-12-08",
+   "jobs": []
+  },
+  {
+   "id": "lk-369178",
+   "source": "linkareer",
+   "company": "현대모비스",
+   "title": "[현대모비스] 소방/안전관리 (경기 포천)",
+   "url": "https://linkareer.com/activity/369178",
    "start": "",
    "end": "2026-12-08",
    "jobs": []
@@ -410,16 +460,6 @@
    ],
    "cg": 15503,
    "size": "기타"
-  },
-  {
-   "id": "srm-55703424",
-   "source": "saramin",
-   "company": "한양이엔지",
-   "title": "[정규 • 계약] 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703424",
-   "start": "",
-   "end": "2026-12-09",
-   "jobs": []
   },
   {
    "id": "lk-368710",
@@ -707,6 +747,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55631117",
+   "source": "saramin",
+   "company": "동일캔바스엔지니어링",
+   "title": "하반기 신입/경력 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631117",
+   "start": "",
+   "end": "2026-12-13",
+   "jobs": []
+  },
+  {
    "id": "lk-369248",
    "source": "linkareer",
    "company": "미원상사",
@@ -855,16 +905,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55721474",
-   "source": "saramin",
-   "company": "티디케이한국",
-   "title": "[평택본사] 생산직/기술직 정규직 신입 인력 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55721474",
-   "start": "",
-   "end": "2026-12-13",
-   "jobs": []
-  },
-  {
    "id": "lk-368883",
    "source": "linkareer",
    "company": "파라타항공",
@@ -989,6 +1029,16 @@
    ],
    "cg": 696,
    "size": "중견"
+  },
+  {
+   "id": "srm-55758299",
+   "source": "saramin",
+   "company": "지오엘리먼트",
+   "title": "2027년 지오엘리먼트 신입/경력사원 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758299",
+   "start": "",
+   "end": "2026-12-14",
+   "jobs": []
   },
   {
    "id": "js-107473",
@@ -1535,6 +1585,16 @@
    "size": "기타"
   },
   {
+   "id": "srm-55702499",
+   "source": "saramin",
+   "company": "덕산테코피아",
+   "title": "각 사업부별 우수인재 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702499",
+   "start": "",
+   "end": "2026-12-31",
+   "jobs": []
+  },
+  {
    "id": "srm-55490486",
    "source": "saramin",
    "company": "리봄화장품",
@@ -1601,6 +1661,26 @@
    "size": "중견"
   },
   {
+   "id": "srm-55468172",
+   "source": "saramin",
+   "company": "지에프아이",
+   "title": "[코스닥/사세확장] 2026년 하반기 신입/경력 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55468172",
+   "start": "",
+   "end": "2027-01-01",
+   "jobs": []
+  },
+  {
+   "id": "srm-55747632",
+   "source": "saramin",
+   "company": "엠케이피",
+   "title": "반도체 제조업 IT · 정보보안 대졸 신입사원 채용(4년대졸)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747632",
+   "start": "",
+   "end": "2027-01-02",
+   "jobs": []
+  },
+  {
    "id": "lk-368991",
    "source": "linkareer",
    "company": "에이치엘사이언스",
@@ -1661,6 +1741,16 @@
    ],
    "cg": 15775,
    "size": "중견"
+  },
+  {
+   "id": "srm-55697069",
+   "source": "saramin",
+   "company": "엠케이피",
+   "title": "반도체 제조업 기구설계 대졸 신입 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697069",
+   "start": "",
+   "end": "2027-01-27",
+   "jobs": []
   },
   {
    "id": "js-107450",
