@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-12T19:51:48+09:00",
+ "updated": "2026-12-13T17:58:06+09:00",
  "postings": [
-  {
-   "id": "js-106710",
-   "source": "jasoseol",
-   "company": "아이지넷",
-   "title": "각 부문별 신입·경력사원 채용",
-   "url": "https://jasoseol.com/recruit/106710",
-   "start": "2026-10-13",
-   "end": "2026-12-12",
-   "jobs": [
-    "고객 지원 담당자 (고객채널 운영·관리)"
-   ],
-   "cg": 15990,
-   "size": "기타"
-  },
   {
    "id": "js-107605",
    "source": "jasoseol",
@@ -28,16 +14,6 @@
    ],
    "cg": 1589,
    "size": "대기업"
-  },
-  {
-   "id": "srm-55631117",
-   "source": "saramin",
-   "company": "동일캔바스엔지니어링",
-   "title": "하반기 신입/경력 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55631117",
-   "start": "",
-   "end": "2026-12-13",
-   "jobs": []
   },
   {
    "id": "js-107503",
@@ -54,41 +30,11 @@
    "size": "중견"
   },
   {
-   "id": "srm-55690340",
-   "source": "saramin",
-   "company": "선진엔지니어링종합건축사사무소",
-   "title": "2027년 신입사원 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690340",
-   "start": "",
-   "end": "2026-12-13",
-   "jobs": []
-  },
-  {
    "id": "lk-370304",
    "source": "linkareer",
    "company": "섹타나인",
    "title": "[섹타나인] 모바일쿠폰 MD 신입 채용",
    "url": "https://linkareer.com/activity/370304",
-   "start": "",
-   "end": "2026-12-13",
-   "jobs": []
-  },
-  {
-   "id": "srm-55708604",
-   "source": "saramin",
-   "company": "아이씨바이오",
-   "title": "2026년 ICBIO 각 부문 공개채용(신입/경력)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708604",
-   "start": "",
-   "end": "2026-12-13",
-   "jobs": []
-  },
-  {
-   "id": "srm-55668251",
-   "source": "saramin",
-   "company": "이지홀딩스",
-   "title": "이지가족사 수시채용 (내부감사, 구매조달, 구매지원)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55668251",
    "start": "",
    "end": "2026-12-13",
    "jobs": []
@@ -295,6 +241,16 @@
    ],
    "cg": 1604,
    "size": "중견"
+  },
+  {
+   "id": "srm-55708843",
+   "source": "saramin",
+   "company": "티켐",
+   "title": "㈜티켐 국내영업지원 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708843",
+   "start": "",
+   "end": "2026-12-14",
+   "jobs": []
   },
   {
    "id": "lk-370579",
@@ -1020,16 +976,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55797000",
-   "source": "saramin",
-   "company": "퍼포먼스바이티비더블유에이",
-   "title": "[퍼포먼스바이TBWA] 2027 상반기 신입·경력 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797000",
-   "start": "",
-   "end": "2026-12-23",
-   "jobs": []
-  },
-  {
    "id": "lk-370839",
    "source": "linkareer",
    "company": "고려대학교",
@@ -1096,21 +1042,21 @@
    "jobs": []
   },
   {
-   "id": "srm-55808171",
-   "source": "saramin",
-   "company": "동구바이오제약",
-   "title": "동구바이오제약 생산,공장 부문 수시채용 모집(신입&amp;경력)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808171",
-   "start": "",
-   "end": "2026-12-27",
-   "jobs": []
-  },
-  {
    "id": "srm-55701108",
    "source": "saramin",
    "company": "밀크트리",
    "title": "유제품 품질관리 검사원 채용 (고졸 또는 전문대졸)",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701108",
+   "start": "",
+   "end": "2026-12-27",
+   "jobs": []
+  },
+  {
+   "id": "srm-55804605",
+   "source": "saramin",
+   "company": "신동아건설",
+   "title": "2027년 신입, 경력 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804605",
    "start": "",
    "end": "2026-12-27",
    "jobs": []
@@ -1297,6 +1243,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55490486",
+   "source": "saramin",
+   "company": "리봄화장품",
+   "title": "[리봄화장품(주)] 사세확장에 따른 부문별 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55490486",
+   "start": "",
+   "end": "2026-12-31",
+   "jobs": []
+  },
+  {
    "id": "lk-370418",
    "source": "linkareer",
    "company": "에스엠컬처앤콘텐츠",
@@ -1408,16 +1364,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55478670",
-   "source": "saramin",
-   "company": "솔랩",
-   "title": "솔랩㈜ 우주분야 수시 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55478670",
-   "start": "",
-   "end": "2027-01-03",
-   "jobs": []
-  },
-  {
    "id": "lk-370524",
    "source": "linkareer",
    "company": "신풍제약",
@@ -1455,16 +1401,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55780955",
    "start": "",
    "end": "2027-01-08",
-   "jobs": []
-  },
-  {
-   "id": "srm-55825115",
-   "source": "saramin",
-   "company": "에이지엘",
-   "title": "[에이지엘]  2026 하반기  신입사원(포워딩) 모집공고",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55825115",
-   "start": "",
-   "end": "2027-01-11",
    "jobs": []
   },
   {
@@ -1558,16 +1494,6 @@
    "size": "기타"
   },
   {
-   "id": "srm-55730078",
-   "source": "saramin",
-   "company": "성원애드콕제약",
-   "title": "2026년 각 부문별 신입/경력직 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730078",
-   "start": "",
-   "end": "2027-01-31",
-   "jobs": []
-  },
-  {
    "id": "lk-370536",
    "source": "linkareer",
    "company": "엘에스에스씨",
@@ -1623,6 +1549,26 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752274",
    "start": "",
    "end": "2027-02-04",
+   "jobs": []
+  },
+  {
+   "id": "srm-55788250",
+   "source": "saramin",
+   "company": "진흥정보산업",
+   "title": "정규직 신입사원 채용 (사무직)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55788250",
+   "start": "",
+   "end": "2027-02-06",
+   "jobs": []
+  },
+  {
+   "id": "srm-55794326",
+   "source": "saramin",
+   "company": "유비즈솔루션",
+   "title": "영업지원 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794326",
+   "start": "",
+   "end": "2027-02-07",
    "jobs": []
   },
   {
