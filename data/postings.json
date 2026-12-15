@@ -1,228 +1,6 @@
 {
- "updated": "2026-12-14T18:18:17+09:00",
+ "updated": "2026-12-16T00:13:13+09:00",
  "postings": [
-  {
-   "id": "js-107554",
-   "source": "jasoseol",
-   "company": "대학내일ES",
-   "title": "마케팅(AE)/에디터 디자이너/HRM 및 재무/회계 인턴/신입/경력 채용",
-   "url": "https://jasoseol.com/recruit/107554",
-   "start": "2026-12-04",
-   "end": "2026-12-14",
-   "jobs": [
-    "[대학내일] STAFF(재무/회계)_재무팀_신입(정규직)",
-    "[대학내일] 마케팅(AE)_비즈니스임팩트2본부_신입(정규직)"
-   ],
-   "cg": 13811,
-   "size": "기타"
-  },
-  {
-   "id": "js-107507",
-   "source": "jasoseol",
-   "company": "비씨월드제약",
-   "title": "2026년 4차 정기 채용",
-   "url": "https://jasoseol.com/recruit/107507",
-   "start": "2026-12-05",
-   "end": "2026-12-14",
-   "jobs": [
-    "사업개발팀",
-    "기술 지원팀"
-   ],
-   "cg": 3385,
-   "size": "기타"
-  },
-  {
-   "id": "js-107397",
-   "source": "jasoseol",
-   "company": "쌍용건설",
-   "title": "2027년 신입사원 채용",
-   "url": "https://jasoseol.com/recruit/107397",
-   "start": "2026-12-01",
-   "end": "2026-12-14",
-   "jobs": [
-    "해외건축",
-    "전기",
-    "설비",
-    "관리"
-   ],
-   "cg": 696,
-   "size": "중견"
-  },
-  {
-   "id": "lk-370580",
-   "source": "linkareer",
-   "company": "에어코리아",
-   "title": "[에어코리아] 2026-13호 김해공항 여객운송직 신입 채용",
-   "url": "https://linkareer.com/activity/370580",
-   "start": "",
-   "end": "2026-12-14",
-   "jobs": []
-  },
-  {
-   "id": "js-107473",
-   "source": "jasoseol",
-   "company": "티에이치엔",
-   "title": "기술부문(생산기술-전동화라인)-신입 or 경력",
-   "url": "https://jasoseol.com/recruit/107473",
-   "start": "2026-12-01",
-   "end": "2026-12-14",
-   "jobs": [
-    "기술부문-생산기술(전동화라인)-신입-대구(구지)"
-   ],
-   "cg": 1604,
-   "size": "중견"
-  },
-  {
-   "id": "js-107455",
-   "source": "jasoseol",
-   "company": "티에이치엔",
-   "title": "구매부문(신입 or 경력)",
-   "url": "https://jasoseol.com/recruit/107455",
-   "start": "2026-12-01",
-   "end": "2026-12-14",
-   "jobs": [
-    "구매부문-구매기획-신입-군포",
-    "구매부문-부품개발-신입-군포"
-   ],
-   "cg": 1604,
-   "size": "중견"
-  },
-  {
-   "id": "lk-370579",
-   "source": "linkareer",
-   "company": "ABC마트코리아",
-   "title": "[ABC마트코리아] 사무직 각 부문별 신입/경력 사원 모집",
-   "url": "https://linkareer.com/activity/370579",
-   "start": "",
-   "end": "2026-12-15",
-   "jobs": []
-  },
-  {
-   "id": "lk-370851",
-   "source": "linkareer",
-   "company": "국민대학교",
-   "title": "[국민대학교] [신입직원 채용: 2027학년도 상반기] 일반직 직원 신규 채용",
-   "url": "https://linkareer.com/activity/370851",
-   "start": "",
-   "end": "2026-12-15",
-   "jobs": []
-  },
-  {
-   "id": "lk-370239",
-   "source": "linkareer",
-   "company": "녹십자웰빙",
-   "title": "[녹십자웰빙] 병의원영업(MR)_강원도(신입/경력)",
-   "url": "https://linkareer.com/activity/370239",
-   "start": "",
-   "end": "2026-12-15",
-   "jobs": []
-  },
-  {
-   "id": "js-107471",
-   "source": "jasoseol",
-   "company": "대한적십자사 혈액관리본부",
-   "title": "2027년도 제1차 전문직(간호·보건·운수) 신규 직원 공개 모집",
-   "url": "https://jasoseol.com/recruit/107471",
-   "start": "2026-11-30",
-   "end": "2026-12-15",
-   "jobs": [
-    "[서울남부혈액원] 간호직",
-    "[서울동부혈액원] 간호직",
-    "[부산혈액원] 간호직",
-    "[대구·경북혈액원] 간호직",
-    "[인천혈액원] 간호직",
-    "[울산혈액원] 간호직",
-    "[경기혈액원] 간호직",
-    "[충북혈액원] 간호직",
-    "[전북특별자치도혈액원] 간호직",
-    "[전남광주통합특별시혈액원] 간호직",
-    "[전국] 간호직",
-    "[서울남부혈액원] 보건직",
-    "[대구·경북혈액원] 보건직",
-    "[전국] 보건직",
-    "[서울중앙혈액원] 운수직",
-    "[서울남부혈액원] 운수직",
-    "[서울동부혈액원] 운수직",
-    "[부산혈액원] 운수직",
-    "[강원특별자치도혈액원] 운수직",
-    "[서울남부혈액원] 간호직 (보훈)",
-    "[부산혈액원] 간호직 (보훈)",
-    "[대구·경북혈액원] 간호직 (보훈)",
-    "[인천혈액원] 간호직 (보훈)",
-    "[울산혈액원] 간호직 (보훈)"
-   ],
-   "cg": 15343,
-   "size": "기타"
-  },
-  {
-   "id": "js-107444",
-   "source": "jasoseol",
-   "company": "코닝정밀소재",
-   "title": "2027년 대졸 정규직 신입 채용",
-   "url": "https://jasoseol.com/recruit/107444",
-   "start": "2026-12-01",
-   "end": "2026-12-15",
-   "jobs": [
-    "엔지니어 (제조, 기술, 품질, Infra)",
-    "환경안전",
-    "SCM",
-    "영업",
-    "정보보호"
-   ],
-   "cg": 6936,
-   "size": "대기업"
-  },
-  {
-   "id": "srm-55580471",
-   "source": "saramin",
-   "company": "태봉산업",
-   "title": "2026년 (주)태봉산업 울산 구매 FTA/아산 생산 경력직 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55580471",
-   "start": "",
-   "end": "2026-12-15",
-   "jobs": []
-  },
-  {
-   "id": "lk-367957",
-   "source": "linkareer",
-   "company": "토스플레이스",
-   "title": "[토스플레이스] Direct Sales Associate (~12/15)",
-   "url": "https://linkareer.com/activity/367957",
-   "start": "",
-   "end": "2026-12-15",
-   "jobs": []
-  },
-  {
-   "id": "js-107468",
-   "source": "jasoseol",
-   "company": "한국문학번역원",
-   "title": "2027년도 제1차 NCS기반 공개채용 (정규직·공무직·계약직·체험형 청년인턴)",
-   "url": "https://jasoseol.com/recruit/107468",
-   "start": "2026-12-01",
-   "end": "2026-12-15",
-   "jobs": [
-    "일반행정(인사노무)",
-    "사업운영",
-    "정보기술",
-    "정보기술"
-   ],
-   "cg": 486,
-   "size": "기타"
-  },
-  {
-   "id": "js-107378",
-   "source": "jasoseol",
-   "company": "한양디지텍",
-   "title": "각 부문 채용",
-   "url": "https://jasoseol.com/recruit/107378",
-   "start": "2026-11-26",
-   "end": "2026-12-15",
-   "jobs": [
-    "제품검증 & 분석 엔지니어"
-   ],
-   "cg": 5121,
-   "size": "기타"
-  },
   {
    "id": "js-107547",
    "source": "jasoseol",
@@ -250,16 +28,6 @@
    ],
    "cg": 2165,
    "size": "중견"
-  },
-  {
-   "id": "lk-370376",
-   "source": "linkareer",
-   "company": "교원프라퍼티",
-   "title": "[교원프라퍼티] Wells 영업관리(BM) 호남권(신입)",
-   "url": "https://linkareer.com/activity/370376",
-   "start": "",
-   "end": "2026-12-16",
-   "jobs": []
   },
   {
    "id": "js-107566",
@@ -291,26 +59,6 @@
    "size": "대기업"
   },
   {
-   "id": "lk-370464",
-   "source": "linkareer",
-   "company": "포스코와이드",
-   "title": "[포스코와이드] 기술직(기계, 전기) 정규직 채용",
-   "url": "https://linkareer.com/activity/370464",
-   "start": "",
-   "end": "2026-12-16",
-   "jobs": []
-  },
-  {
-   "id": "srm-55773809",
-   "source": "saramin",
-   "company": "한양이엔지",
-   "title": "[정규 • 계약] 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773809",
-   "start": "",
-   "end": "2026-12-16",
-   "jobs": []
-  },
-  {
    "id": "lk-370572",
    "source": "linkareer",
    "company": "JW홀딩스",
@@ -321,21 +69,21 @@
    "jobs": []
   },
   {
-   "id": "lk-370725",
+   "id": "lk-371136",
    "source": "linkareer",
-   "company": "뉴로클",
-   "title": "글로벌 B2B 마케팅 매니저(신입)",
-   "url": "https://linkareer.com/activity/370725",
+   "company": "강원문화재단",
+   "title": "[강원문화재단] 2026년 제3회 직원 공개모집",
+   "url": "https://linkareer.com/activity/371136",
    "start": "",
    "end": "2026-12-17",
    "jobs": []
   },
   {
-   "id": "lk-370391",
+   "id": "lk-370725",
    "source": "linkareer",
-   "company": "동희오토",
-   "title": "[동희오토] 안전협력실 하도급 운영 담당 신입사원 채용",
-   "url": "https://linkareer.com/activity/370391",
+   "company": "뉴로클",
+   "title": "글로벌 B2B 마케팅 매니저(신입)",
+   "url": "https://linkareer.com/activity/370725",
    "start": "",
    "end": "2026-12-17",
    "jobs": []
@@ -382,16 +130,6 @@
    "size": "대기업"
   },
   {
-   "id": "lk-370305",
-   "source": "linkareer",
-   "company": "성동구도시관리공단",
-   "title": "[성동구도시관리공단] 정규직 공개채용 공고",
-   "url": "https://linkareer.com/activity/370305",
-   "start": "",
-   "end": "2026-12-18",
-   "jobs": []
-  },
-  {
    "id": "js-107638",
    "source": "jasoseol",
    "company": "LS MnM",
@@ -431,16 +169,6 @@
    ],
    "cg": 4291,
    "size": "중견"
-  },
-  {
-   "id": "lk-370270",
-   "source": "linkareer",
-   "company": "경신",
-   "title": "[경신] 2027년 1분기 신입/경력 채용",
-   "url": "https://linkareer.com/activity/370270",
-   "start": "",
-   "end": "2026-12-20",
-   "jobs": []
   },
   {
    "id": "srm-55343616",
@@ -539,16 +267,6 @@
    "size": "대기업"
   },
   {
-   "id": "lk-370470",
-   "source": "linkareer",
-   "company": "아워홈",
-   "title": "[아워홈] 안산공장 생산기획 및 관리 담당자 신입 채용",
-   "url": "https://linkareer.com/activity/370470",
-   "start": "",
-   "end": "2026-12-20",
-   "jobs": []
-  },
-  {
    "id": "js-107607",
    "source": "jasoseol",
    "company": "용마로지스",
@@ -581,34 +299,18 @@
    "jobs": []
   },
   {
-   "id": "srm-55758299",
-   "source": "saramin",
-   "company": "지오엘리먼트",
-   "title": "2027년 지오엘리먼트 신입/경력사원 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758299",
-   "start": "",
+   "id": "js-107667",
+   "source": "jasoseol",
+   "company": "중앙대학교병원",
+   "title": "(광명병원) 기획팀 행정직 (정규직) 모집 (2026.12)",
+   "url": "https://jasoseol.com/recruit/107667",
+   "start": "2026-12-14",
    "end": "2026-12-20",
-   "jobs": []
-  },
-  {
-   "id": "lk-370439",
-   "source": "linkareer",
-   "company": "평화발레오",
-   "title": "[평화발레오] 회전체 설계 채용",
-   "url": "https://linkareer.com/activity/370439",
-   "start": "",
-   "end": "2026-12-20",
-   "jobs": []
-  },
-  {
-   "id": "lk-370452",
-   "source": "linkareer",
-   "company": "한국유나이티드제약",
-   "title": "[한국유나이티드제약] 생산팀 신입/경력사원 모집",
-   "url": "https://linkareer.com/activity/370452",
-   "start": "",
-   "end": "2026-12-20",
-   "jobs": []
+   "jobs": [
+    "행정-기획팀"
+   ],
+   "cg": 7443,
+   "size": "기타"
   },
   {
    "id": "js-107635",
@@ -735,11 +437,11 @@
    "size": "기타"
   },
   {
-   "id": "srm-55676266",
-   "source": "saramin",
-   "company": "에스앤에스텍",
-   "title": "2027년 신입 및 경력사원 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55676266",
+   "id": "lk-371139",
+   "source": "linkareer",
+   "company": "코오롱생명과학",
+   "title": "[코오롱생명과학] 충주공장 의약생산(API 생산) 직무 신입/인턴 채용",
+   "url": "https://linkareer.com/activity/371139",
    "start": "",
    "end": "2026-12-21",
    "jobs": []
@@ -783,6 +485,16 @@
    "size": "기타"
   },
   {
+   "id": "srm-55647058",
+   "source": "saramin",
+   "company": "엠에스홀딩스",
+   "title": "[MS홀딩스] 2026년 공산 · 농산 · 축산 신입 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647058",
+   "start": "",
+   "end": "2026-12-22",
+   "jobs": []
+  },
+  {
    "id": "lk-370582",
    "source": "linkareer",
    "company": "영상물등급위원회",
@@ -803,21 +515,21 @@
    "jobs": []
   },
   {
-   "id": "lk-370856",
-   "source": "linkareer",
+   "id": "srm-55794629",
+   "source": "saramin",
    "company": "중앙백신연구소",
-   "title": "[중앙백신연구소] 조류 바이러스 항원 생산 부문",
-   "url": "https://linkareer.com/activity/370856",
+   "title": "2027년 중앙백신연구소 상반기 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794629",
    "start": "",
    "end": "2026-12-23",
    "jobs": []
   },
   {
-   "id": "lk-370281",
-   "source": "linkareer",
-   "company": "코레일네트웍스",
-   "title": "[코레일네트웍스] 2027년 상반기 공개채용",
-   "url": "https://linkareer.com/activity/370281",
+   "id": "srm-55797000",
+   "source": "saramin",
+   "company": "퍼포먼스바이티비더블유에이",
+   "title": "[퍼포먼스바이TBWA] 2027 상반기 신입·경력 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797000",
    "start": "",
    "end": "2026-12-23",
    "jobs": []
@@ -835,6 +547,16 @@
     "[기술직] 클린룸/드라이룸 시설관리"
    ],
    "cg": 1472
+  },
+  {
+   "id": "srm-55809479",
+   "source": "saramin",
+   "company": "강남건영",
+   "title": "건설현장 건축 / 토목 / 기계 / 전기 / 안전 신입사원 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809479",
+   "start": "",
+   "end": "2026-12-24",
+   "jobs": []
   },
   {
    "id": "lk-370839",
@@ -857,6 +579,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55628961",
+   "source": "saramin",
+   "company": "공간제작소",
+   "title": "2026년 부문별 신입 및 경력사원 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55628961",
+   "start": "",
+   "end": "2026-12-25",
+   "jobs": []
+  },
+  {
    "id": "lk-370682",
    "source": "linkareer",
    "company": "베르통신",
@@ -864,6 +596,16 @@
    "url": "https://linkareer.com/activity/370682",
    "start": "",
    "end": "2026-12-25",
+   "jobs": []
+  },
+  {
+   "id": "lk-371464",
+   "source": "linkareer",
+   "company": "SM엔터테인먼트",
+   "title": "[SM엔터테인먼트] 매니지먼트 담당자 채용 (신입/경력)",
+   "url": "https://linkareer.com/activity/371464",
+   "start": "",
+   "end": "2026-12-27",
    "jobs": []
   },
   {
@@ -883,11 +625,11 @@
    "size": "대기업"
   },
   {
-   "id": "srm-54326460",
-   "source": "saramin",
-   "company": "금광기업",
-   "title": "2026년 하반기 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54326460",
+   "id": "lk-371126",
+   "source": "linkareer",
+   "company": "국순당",
+   "title": "[국순당] [신입/경력] 와인영업(ON 채널) 인재채용",
+   "url": "https://linkareer.com/activity/371126",
    "start": "",
    "end": "2026-12-27",
    "jobs": []
@@ -907,6 +649,16 @@
    "size": "대기업"
   },
   {
+   "id": "lk-371127",
+   "source": "linkareer",
+   "company": "김앤장법률사무소",
+   "title": "[김앤장법률사무소] [채용공고] 송무 스탭(신입) 수시 채용",
+   "url": "https://linkareer.com/activity/371127",
+   "start": "",
+   "end": "2026-12-27",
+   "jobs": []
+  },
+  {
    "id": "js-107613",
    "source": "jasoseol",
    "company": "대원강업",
@@ -924,11 +676,81 @@
    "size": "대기업"
   },
   {
-   "id": "srm-55701108",
+   "id": "srm-55808171",
    "source": "saramin",
-   "company": "밀크트리",
-   "title": "유제품 품질관리 검사원 채용 (고졸 또는 전문대졸)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701108",
+   "company": "동구바이오제약",
+   "title": "동구바이오제약 생산,공장 부문 수시채용 모집(신입&amp;경력)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808171",
+   "start": "",
+   "end": "2026-12-27",
+   "jobs": []
+  },
+  {
+   "id": "srm-55818955",
+   "source": "saramin",
+   "company": "동방",
+   "title": "각 부문 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818955",
+   "start": "",
+   "end": "2026-12-27",
+   "jobs": []
+  },
+  {
+   "id": "lk-371417",
+   "source": "linkareer",
+   "company": "동성화인텍",
+   "title": "[동성화인텍] 공무팀 기계설비 유지보수 신입/경력 채용",
+   "url": "https://linkareer.com/activity/371417",
+   "start": "",
+   "end": "2026-12-27",
+   "jobs": []
+  },
+  {
+   "id": "srm-55804605",
+   "source": "saramin",
+   "company": "신동아건설",
+   "title": "2027년 신입, 경력 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804605",
+   "start": "",
+   "end": "2026-12-27",
+   "jobs": []
+  },
+  {
+   "id": "lk-371156",
+   "source": "linkareer",
+   "company": "아모레퍼시픽",
+   "title": "[아모레퍼시픽] [신입/경력] '26년 AMOREPACIFIC 판매사원 채용_북촌 설화수의 집(글로벌)",
+   "url": "https://linkareer.com/activity/371156",
+   "start": "",
+   "end": "2026-12-27",
+   "jobs": []
+  },
+  {
+   "id": "srm-55830733",
+   "source": "saramin",
+   "company": "에르모어",
+   "title": "[KOSDAQ 꿈비그룹 계열사] 재무경영팀 신입/경력 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830733",
+   "start": "",
+   "end": "2026-12-27",
+   "jobs": []
+  },
+  {
+   "id": "srm-55830078",
+   "source": "saramin",
+   "company": "코젠바이오텍",
+   "title": "2027 신입/경력직 공개채용 (국내영업본부)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830078",
+   "start": "",
+   "end": "2026-12-27",
+   "jobs": []
+  },
+  {
+   "id": "lk-371128",
+   "source": "linkareer",
+   "company": "태양연마",
+   "title": "[태양연마] 2026년 하반기 신입/경력사원 채용",
+   "url": "https://linkareer.com/activity/371128",
    "start": "",
    "end": "2026-12-27",
    "jobs": []
@@ -1003,6 +825,16 @@
    "size": "중견"
   },
   {
+   "id": "lk-371282",
+   "source": "linkareer",
+   "company": "CJ프레시웨이",
+   "title": "[CJ프레시웨이] 고객상담(CS) 신입/경력사원 모집",
+   "url": "https://linkareer.com/activity/371282",
+   "start": "",
+   "end": "2026-12-28",
+   "jobs": []
+  },
+  {
    "id": "js-107466",
    "source": "jasoseol",
    "company": "가톨릭중앙의료원",
@@ -1015,6 +847,56 @@
    ],
    "cg": 2550,
    "size": "기타"
+  },
+  {
+   "id": "srm-55834243",
+   "source": "saramin",
+   "company": "경동제약",
+   "title": "경동제약 2027년 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834243",
+   "start": "",
+   "end": "2026-12-28",
+   "jobs": []
+  },
+  {
+   "id": "lk-371478",
+   "source": "linkareer",
+   "company": "사조푸디스트",
+   "title": "[사조푸디스트] [영업] 유통영업관리 신입/경력사원 모집(김해)",
+   "url": "https://linkareer.com/activity/371478",
+   "start": "",
+   "end": "2026-12-28",
+   "jobs": []
+  },
+  {
+   "id": "srm-55836470",
+   "source": "saramin",
+   "company": "에스비에스미디어넷",
+   "title": "2026 SBS Biz 경제기자 신입·경력 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836470",
+   "start": "",
+   "end": "2026-12-28",
+   "jobs": []
+  },
+  {
+   "id": "lk-371477",
+   "source": "linkareer",
+   "company": "엠앤씨솔루션",
+   "title": "[엠앤씨솔루션] 품질생산 신입/경력사원 채용(공정품질관리)",
+   "url": "https://linkareer.com/activity/371477",
+   "start": "",
+   "end": "2026-12-28",
+   "jobs": []
+  },
+  {
+   "id": "lk-371340",
+   "source": "linkareer",
+   "company": "테크윙",
+   "title": "[테크윙] 제조그룹 대규모 채용",
+   "url": "https://linkareer.com/activity/371340",
+   "start": "",
+   "end": "2026-12-28",
+   "jobs": []
   },
   {
    "id": "lk-370569",
@@ -1115,21 +997,41 @@
    "jobs": []
   },
   {
-   "id": "srm-55490486",
-   "source": "saramin",
-   "company": "리봄화장품",
-   "title": "[리봄화장품(주)] 사세확장에 따른 부문별 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55490486",
+   "id": "lk-371320",
+   "source": "linkareer",
+   "company": "샘표식품",
+   "title": "[샘표식품] 곡물 및 채소 발효 연구개발 (오송, 정규직)",
+   "url": "https://linkareer.com/activity/371320",
    "start": "",
    "end": "2026-12-31",
    "jobs": []
   },
   {
-   "id": "lk-370418",
+   "id": "srm-55716967",
+   "source": "saramin",
+   "company": "성도이엔지",
+   "title": "2026년 하반기 사업부문 신입사원 및 경력사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55716967",
+   "start": "",
+   "end": "2026-12-31",
+   "jobs": []
+  },
+  {
+   "id": "srm-55647611",
+   "source": "saramin",
+   "company": "시스원",
+   "title": "2027 신입 및 경력사원 공채",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647611",
+   "start": "",
+   "end": "2026-12-31",
+   "jobs": []
+  },
+  {
+   "id": "lk-371473",
    "source": "linkareer",
    "company": "에스엠컬처앤콘텐츠",
-   "title": "[에스엠컬처앤콘텐츠] 법인영업 담당 신입/경력직 채용",
-   "url": "https://linkareer.com/activity/370418",
+   "title": "[에스엠컬처앤콘텐츠] 호텔 예약대행 및 영업기획 신입/경력직 채용",
+   "url": "https://linkareer.com/activity/371473",
    "start": "",
    "end": "2026-12-31",
    "jobs": []
@@ -1145,11 +1047,21 @@
    "jobs": []
   },
   {
-   "id": "lk-370410",
+   "id": "srm-55757561",
+   "source": "saramin",
+   "company": "에이스냉동공조",
+   "title": "2026년 하반기 각 부문별 신입/경력 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757561",
+   "start": "",
+   "end": "2026-12-31",
+   "jobs": []
+  },
+  {
+   "id": "lk-371414",
    "source": "linkareer",
-   "company": "에이셋",
-   "title": "[에이셋] 모델 에이전시 CX, CS 매니저 채용",
-   "url": "https://linkareer.com/activity/370410",
+   "company": "오스템임플란트",
+   "title": "[오스템임플란트] (생산총괄본부/송도) 의료/영상장비 제조직 채용",
+   "url": "https://linkareer.com/activity/371414",
    "start": "",
    "end": "2026-12-31",
    "jobs": []
@@ -1160,16 +1072,6 @@
    "company": "유진자산운용",
    "title": "[유진자산운용] 채권운용본부 ESG리서치팀 신규직원 채용 공고",
    "url": "https://linkareer.com/activity/370581",
-   "start": "",
-   "end": "2026-12-31",
-   "jobs": []
-  },
-  {
-   "id": "srm-55086913",
-   "source": "saramin",
-   "company": "이노스페이스",
-   "title": "2026 이노스페이스 신입/경력 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55086913",
    "start": "",
    "end": "2026-12-31",
    "jobs": []
@@ -1190,31 +1092,11 @@
    "size": "기타"
   },
   {
-   "id": "srm-55768740",
-   "source": "saramin",
-   "company": "조인트유창써멀시스템",
-   "title": "[주 4일 근무제 도입] 각 부문별 신입 및 경력 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768740",
-   "start": "",
-   "end": "2026-12-31",
-   "jobs": []
-  },
-  {
    "id": "lk-371081",
    "source": "linkareer",
    "company": "케이엔솔",
    "title": "[케이엔솔] 하이테크팀 전기/시공 신입 채용",
    "url": "https://linkareer.com/activity/371081",
-   "start": "",
-   "end": "2026-12-31",
-   "jobs": []
-  },
-  {
-   "id": "lk-370446",
-   "source": "linkareer",
-   "company": "테크빌교육",
-   "title": "[테크빌교육] AX개발팀 신입사원 모집",
-   "url": "https://linkareer.com/activity/370446",
    "start": "",
    "end": "2026-12-31",
    "jobs": []
@@ -1236,41 +1118,11 @@
    "size": "중견"
   },
   {
-   "id": "srm-55468172",
-   "source": "saramin",
-   "company": "지에프아이",
-   "title": "[코스닥/사세확장] 2026년 하반기 신입/경력 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55468172",
-   "start": "",
-   "end": "2027-01-01",
-   "jobs": []
-  },
-  {
    "id": "lk-371012",
    "source": "linkareer",
    "company": "링커리어",
    "title": "[링커리어] 위포트팀 취업 교재 기획·편집 담당자",
    "url": "https://linkareer.com/activity/371012",
-   "start": "",
-   "end": "2027-01-03",
-   "jobs": []
-  },
-  {
-   "id": "srm-55836444",
-   "source": "saramin",
-   "company": "시큐리티콘텐츠허브",
-   "title": "[세종/조치원] 정보보안 콘텐츠개발 신입사원 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836444",
-   "start": "",
-   "end": "2027-01-03",
-   "jobs": []
-  },
-  {
-   "id": "lk-370524",
-   "source": "linkareer",
-   "company": "신풍제약",
-   "title": "[신풍제약] 2026년 하반기 연구본부 합성연구팀 신입 채용",
-   "url": "https://linkareer.com/activity/370524",
    "start": "",
    "end": "2027-01-03",
    "jobs": []
@@ -1286,11 +1138,31 @@
    "jobs": []
   },
   {
-   "id": "srm-55835916",
+   "id": "lk-371423",
+   "source": "linkareer",
+   "company": "현대렌탈케어",
+   "title": "[현대렌탈케어] VOC 관리 신입/경력사원 채용",
+   "url": "https://linkareer.com/activity/371423",
+   "start": "",
+   "end": "2027-01-03",
+   "jobs": []
+  },
+  {
+   "id": "srm-55842088",
    "source": "saramin",
-   "company": "와토스코리아",
-   "title": "[제품설계] 와토스코리아 제품 개발팀 신입사원 채용합니다.",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55835916",
+   "company": "인텍에프에이",
+   "title": "제품설계 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842088",
+   "start": "",
+   "end": "2027-01-13",
+   "jobs": []
+  },
+  {
+   "id": "lk-371257",
+   "source": "linkareer",
+   "company": "테크윙",
+   "title": "[테크윙] 고객만족(CS) 신입 채용",
+   "url": "https://linkareer.com/activity/371257",
    "start": "",
    "end": "2027-01-13",
    "jobs": []
@@ -1327,6 +1199,26 @@
    "size": "중견"
   },
   {
+   "id": "srm-55718829",
+   "source": "saramin",
+   "company": "이제너두",
+   "title": "2026년 이제너두(주) 하반기 수시 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718829",
+   "start": "",
+   "end": "2027-01-17",
+   "jobs": []
+  },
+  {
+   "id": "srm-55833013",
+   "source": "saramin",
+   "company": "지원건설",
+   "title": "2027년 상반기 공채 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833013",
+   "start": "",
+   "end": "2027-01-17",
+   "jobs": []
+  },
+  {
    "id": "lk-370698",
    "source": "linkareer",
    "company": "피에이치에이",
@@ -1334,6 +1226,36 @@
    "url": "https://linkareer.com/activity/370698",
    "start": "",
    "end": "2027-01-17",
+   "jobs": []
+  },
+  {
+   "id": "lk-371163",
+   "source": "linkareer",
+   "company": "한강식품",
+   "title": "[한강식품] 2026년 1월 수시채용",
+   "url": "https://linkareer.com/activity/371163",
+   "start": "",
+   "end": "2027-01-17",
+   "jobs": []
+  },
+  {
+   "id": "lk-371125",
+   "source": "linkareer",
+   "company": "포항산업과학연구원",
+   "title": "[포항산업과학연구원] 2026년 하반기 수시 RIST 연구직 채용",
+   "url": "https://linkareer.com/activity/371125",
+   "start": "",
+   "end": "2027-01-18",
+   "jobs": []
+  },
+  {
+   "id": "lk-371124",
+   "source": "linkareer",
+   "company": "포항산업과학연구원",
+   "title": "[포항산업과학연구원] 2026년 하반기 수시 RIST 행정직 채용",
+   "url": "https://linkareer.com/activity/371124",
+   "start": "",
+   "end": "2027-01-18",
    "jobs": []
   },
   {
@@ -1393,16 +1315,6 @@
    "size": "기타"
   },
   {
-   "id": "lk-370536",
-   "source": "linkareer",
-   "company": "엘에스에스씨",
-   "title": "[LSSC] 미디어커머스 콘텐츠 마케터",
-   "url": "https://linkareer.com/activity/370536",
-   "start": "",
-   "end": "2027-01-31",
-   "jobs": []
-  },
-  {
    "id": "js-107292",
    "source": "jasoseol",
    "company": "피알원",
@@ -1431,6 +1343,30 @@
    "size": "기타"
   },
   {
+   "id": "lk-371353",
+   "source": "linkareer",
+   "company": "월급쟁이부자들",
+   "title": "[월급쟁이부자들] 교육 운영 매니저 (주니어/신입 가능)",
+   "url": "https://linkareer.com/activity/371353",
+   "start": "",
+   "end": "2027-02-11",
+   "jobs": []
+  },
+  {
+   "id": "js-107671",
+   "source": "jasoseol",
+   "company": "앤마들린",
+   "title": "[신입] 뷰티 브랜드 세일즈/운영 매니저",
+   "url": "https://jasoseol.com/recruit/107671",
+   "start": "2026-12-15",
+   "end": "2027-02-12",
+   "jobs": [
+    "뷰티 브랜드 세일즈/운영 매니저"
+   ],
+   "cg": 16027,
+   "size": "기타"
+  },
+  {
    "id": "srm-55472220",
    "source": "saramin",
    "company": "원빌딩부동산중개",
@@ -1438,176 +1374,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55472220",
    "start": "",
    "end": "2027-02-17",
-   "jobs": []
-  },
-  {
-   "id": "lk-370177",
-   "source": "linkareer",
-   "company": "NIT서비스",
-   "title": "[NIT서비스] NAVER/CLOUD 보안관제",
-   "url": "https://linkareer.com/activity/370177",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370180",
-   "source": "linkareer",
-   "company": "나이스정보통신",
-   "title": "[나이스정보통신] 법무_사내변호사(신입/경력)",
-   "url": "https://linkareer.com/activity/370180",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370365",
-   "source": "linkareer",
-   "company": "네비웍스",
-   "title": "[네비웍스] 마케팅·기획 운영 담당자 채용 (신입~경력 3년)",
-   "url": "https://linkareer.com/activity/370365",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370277",
-   "source": "linkareer",
-   "company": "마이리얼트립",
-   "title": "[마이리얼트립] T&A실 유럽팀 사업개발 매니저",
-   "url": "https://linkareer.com/activity/370277",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370276",
-   "source": "linkareer",
-   "company": "마이리얼트립",
-   "title": "[마이리얼트립] T&A 일본 사업개발 매니저",
-   "url": "https://linkareer.com/activity/370276",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370275",
-   "source": "linkareer",
-   "company": "마이리얼트립",
-   "title": "[마이리얼트립] T&A 미주/대양주 사업개발 매니저",
-   "url": "https://linkareer.com/activity/370275",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370188",
-   "source": "linkareer",
-   "company": "발렉스서비스",
-   "title": "[발렉스서비스] [이천-FAB지원팀]이천 SK하이닉스 라인 내 파트 별 제조지원 담당자 모집",
-   "url": "https://linkareer.com/activity/370188",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370184",
-   "source": "linkareer",
-   "company": "발렉스서비스",
-   "title": "[발렉스서비스] [이천-공정물류팀] 이천SK하이닉스 내 반도체 물류지원(Cart 운반 · 입출고)인재 모집(초보/휴학생/주부 환영)",
-   "url": "https://linkareer.com/activity/370184",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370345",
-   "source": "linkareer",
-   "company": "수퍼게이트",
-   "title": "[수퍼게이트] 인공지능 개발자 모집 (신입)",
-   "url": "https://linkareer.com/activity/370345",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370187",
-   "source": "linkareer",
-   "company": "어트랙트",
-   "title": "[주식회사 어트랙트] 뽐떡볶이 국내외 유통 운영 신입 채용 (대구)",
-   "url": "https://linkareer.com/activity/370187",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370240",
-   "source": "linkareer",
-   "company": "투투",
-   "title": "초보 가능! 재택 주문관리 업무 직원모집(지역 장소무관)",
-   "url": "https://linkareer.com/activity/370240",
-   "start": "",
-   "end": "2027-03-09",
-   "jobs": []
-  },
-  {
-   "id": "lk-370344",
-   "source": "linkareer",
-   "company": "IPECS",
-   "title": "[IPECS] - Backend Developer",
-   "url": "https://linkareer.com/activity/370344",
-   "start": "",
-   "end": "2027-03-10",
-   "jobs": []
-  },
-  {
-   "id": "lk-370431",
-   "source": "linkareer",
-   "company": "엘리스",
-   "title": "[엘리스] AI 엔지니어 (Platform)",
-   "url": "https://linkareer.com/activity/370431",
-   "start": "",
-   "end": "2027-03-10",
-   "jobs": []
-  },
-  {
-   "id": "lk-370429",
-   "source": "linkareer",
-   "company": "우아한청년들",
-   "title": "[우아한청년들] 신입 협력사 운영 지원(신입)",
-   "url": "https://linkareer.com/activity/370429",
-   "start": "",
-   "end": "2027-03-10",
-   "jobs": []
-  },
-  {
-   "id": "lk-370437",
-   "source": "linkareer",
-   "company": "토스뱅크",
-   "title": "[토스뱅크] Data Analytics Engineer",
-   "url": "https://linkareer.com/activity/370437",
-   "start": "",
-   "end": "2027-03-10",
-   "jobs": []
-  },
-  {
-   "id": "lk-370347",
-   "source": "linkareer",
-   "company": "핀다",
-   "title": "[핀다] 인프라 엔지니어",
-   "url": "https://linkareer.com/activity/370347",
-   "start": "",
-   "end": "2027-03-10",
-   "jobs": []
-  },
-  {
-   "id": "lk-370404",
-   "source": "linkareer",
-   "company": "휴로틱스",
-   "title": "[휴로틱스] Core Platform_웨어러블 알고리즘 제어 개발 담당자",
-   "url": "https://linkareer.com/activity/370404",
-   "start": "",
-   "end": "2027-03-10",
    "jobs": []
   },
   {
@@ -1741,6 +1507,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55834966",
+   "source": "saramin",
+   "company": "성풍이앤에이",
+   "title": "(주)성풍이앤에이 각 부문별 신입 및 경력 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834966",
+   "start": "",
+   "end": "2027-03-14",
+   "jobs": []
+  },
+  {
    "id": "lk-371025",
    "source": "linkareer",
    "company": "스튜디오 이감각",
@@ -1768,6 +1544,86 @@
    "url": "https://linkareer.com/activity/370971",
    "start": "",
    "end": "2027-03-14",
+   "jobs": []
+  },
+  {
+   "id": "lk-371204",
+   "source": "linkareer",
+   "company": "마이리얼트립",
+   "title": "[마이리얼트립] 국내사업실 국내 T&A팀 사업개발 매니저 신입 채용",
+   "url": "https://linkareer.com/activity/371204",
+   "start": "",
+   "end": "2027-03-15",
+   "jobs": []
+  },
+  {
+   "id": "lk-371241",
+   "source": "linkareer",
+   "company": "에임인텔리전스",
+   "title": "[에임인텔리전스] Social Media Manager 채용",
+   "url": "https://linkareer.com/activity/371241",
+   "start": "",
+   "end": "2027-03-15",
+   "jobs": []
+  },
+  {
+   "id": "lk-371338",
+   "source": "linkareer",
+   "company": "와이어트",
+   "title": "[와이어트] Sephora Account Assistant",
+   "url": "https://linkareer.com/activity/371338",
+   "start": "",
+   "end": "2027-03-15",
+   "jobs": []
+  },
+  {
+   "id": "lk-371420",
+   "source": "linkareer",
+   "company": "제이시스메디칼",
+   "title": "[제이시스메디칼] 시장조사 및 영업데이터 관리 담당자 채용 (신입/경력 무관)",
+   "url": "https://linkareer.com/activity/371420",
+   "start": "",
+   "end": "2027-03-15",
+   "jobs": []
+  },
+  {
+   "id": "lk-371358",
+   "source": "linkareer",
+   "company": "코드잇",
+   "title": "(산업기능요원) 백엔드 엔지니어",
+   "url": "https://linkareer.com/activity/371358",
+   "start": "",
+   "end": "2027-03-15",
+   "jobs": []
+  },
+  {
+   "id": "lk-371256",
+   "source": "linkareer",
+   "company": "티켓투더문",
+   "title": "[티켓투더문] 인플루언서 IP 관리 및 비즈니스 담당 신입 채용",
+   "url": "https://linkareer.com/activity/371256",
+   "start": "",
+   "end": "2027-03-15",
+   "jobs": []
+  },
+  {
+   "id": "lk-371259",
+   "source": "linkareer",
+   "company": "팬딩",
+   "title": "[팬딩] 글로벌 매니저 채용 (일본어, 영어)",
+   "url": "https://linkareer.com/activity/371259",
+   "start": "",
+   "end": "2027-03-15",
+   "jobs": []
+  },
+  {
+   "id": "lk-371210",
+   "source": "linkareer",
+   "company": "펄어비스",
+   "title": "[펄어비스]  정산 담당자 모집 (신입/경력)",
+   "url": "https://linkareer.com/activity/371210",
+   "start": "",
+   "end": "2027-03-15",
    "jobs": []
   }
  ],
