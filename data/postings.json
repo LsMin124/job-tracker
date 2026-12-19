@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:02:59+09:00",
+ "updated": "2026-12-20T08:41:29+09:00",
  "postings": [
   {
    "id": "js-107638",
@@ -373,6 +373,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55773358",
+   "source": "saramin",
+   "company": "진우엔지니어링코리아",
+   "title": "(주)진우엔지니어링코리아 관리부 신입사원 채용공고",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773358",
+   "start": "",
+   "end": "2026-12-22",
+   "jobs": []
+  },
+  {
    "id": "lk-372209",
    "source": "linkareer",
    "company": "교원그룹",
@@ -388,6 +398,16 @@
    "company": "동영해운",
    "title": "동영해운(주) 2027년 해운업관련 신입사원 모집",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859110",
+   "start": "",
+   "end": "2026-12-23",
+   "jobs": []
+  },
+  {
+   "id": "srm-55826075",
+   "source": "saramin",
+   "company": "비드테크",
+   "title": "2027 비드테크(BIDTECH)전자입찰연구소 신입사원 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826075",
    "start": "",
    "end": "2026-12-23",
    "jobs": []
@@ -446,16 +466,6 @@
    ],
    "cg": 7443,
    "size": "기타"
-  },
-  {
-   "id": "srm-55797000",
-   "source": "saramin",
-   "company": "퍼포먼스바이티비더블유에이",
-   "title": "[퍼포먼스바이TBWA] 2027 상반기 신입·경력 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797000",
-   "start": "",
-   "end": "2026-12-23",
-   "jobs": []
   },
   {
    "id": "lk-372138",
@@ -624,16 +634,6 @@
    "company": "토스뱅크",
    "title": "[토스뱅크] Data Engineer (Product)",
    "url": "https://linkareer.com/activity/371887",
-   "start": "",
-   "end": "2026-12-27",
-   "jobs": []
-  },
-  {
-   "id": "srm-55870712",
-   "source": "saramin",
-   "company": "티에이케이정보시스템",
-   "title": "[티에이케이정보시스템] 2026년 하반기 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870712",
    "start": "",
    "end": "2026-12-27",
    "jobs": []
@@ -826,16 +826,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55870385",
-   "source": "saramin",
-   "company": "씨제이푸드빌",
-   "title": "[공식] CJ푸드빌 음성공장 베이커리 생산직 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870385",
-   "start": "",
-   "end": "2026-12-30",
-   "jobs": []
-  },
-  {
    "id": "lk-371830",
    "source": "linkareer",
    "company": "제일연마공업",
@@ -880,6 +870,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55490486",
+   "source": "saramin",
+   "company": "리봄화장품",
+   "title": "[리봄화장품(주)] 사세확장에 따른 부문별 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55490486",
+   "start": "",
+   "end": "2026-12-31",
+   "jobs": []
+  },
+  {
    "id": "srm-55865590",
    "source": "saramin",
    "company": "사임당화장품",
@@ -895,6 +895,16 @@
    "company": "스타쉽엔터테인먼트",
    "title": "[스타쉽엔터테인먼트] 프로덕션 담당자 채용(신입/경력)",
    "url": "https://linkareer.com/activity/371645",
+   "start": "",
+   "end": "2026-12-31",
+   "jobs": []
+  },
+  {
+   "id": "srm-55647611",
+   "source": "saramin",
+   "company": "시스원",
+   "title": "2027 신입 및 경력사원 공채",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647611",
    "start": "",
    "end": "2026-12-31",
    "jobs": []
@@ -1067,6 +1077,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55865972",
+   "source": "saramin",
+   "company": "디지털프론티어",
+   "title": "Application Engineer 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865972",
+   "start": "",
+   "end": "2027-01-03",
+   "jobs": []
+  },
+  {
    "id": "srm-55856427",
    "source": "saramin",
    "company": "에르모어",
@@ -1182,6 +1202,16 @@
    "company": "한국카본",
    "title": "[한국카본] [신입] 구매",
    "url": "https://linkareer.com/activity/372141",
+   "start": "",
+   "end": "2027-01-10",
+   "jobs": []
+  },
+  {
+   "id": "srm-55830058",
+   "source": "saramin",
+   "company": "화인스텍",
+   "title": "관리부 영업지원 경력 및 신입사원 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830058",
    "start": "",
    "end": "2027-01-10",
    "jobs": []
@@ -1308,26 +1338,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55869577",
-   "source": "saramin",
-   "company": "한국비엠아이",
-   "title": "(주)한국비엠아이 오송생산2팀 신입사원 채용(무균의약품 제조)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869577",
-   "start": "",
-   "end": "2027-01-16",
-   "jobs": []
-  },
-  {
-   "id": "srm-55864886",
-   "source": "saramin",
-   "company": "디아이동일청주알루미늄사업장",
-   "title": "알루미늄 사업부분 청주공장 신입사원 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864886",
-   "start": "",
-   "end": "2027-01-17",
-   "jobs": []
-  },
-  {
    "id": "srm-55833013",
    "source": "saramin",
    "company": "지원건설",
@@ -1335,16 +1345,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833013",
    "start": "",
    "end": "2027-01-17",
-   "jobs": []
-  },
-  {
-   "id": "srm-55884569",
-   "source": "saramin",
-   "company": "반석회계법인",
-   "title": "[기업회계] 기장직원 (신입사원)  채용 공고",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55884569",
-   "start": "",
-   "end": "2027-01-18",
    "jobs": []
   },
   {
@@ -1374,6 +1374,16 @@
    ],
    "cg": 15775,
    "size": "중견"
+  },
+  {
+   "id": "srm-55856789",
+   "source": "saramin",
+   "company": "인바이오",
+   "title": "인바이오(주) 2027년 상반기 신입/경력 공개 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856789",
+   "start": "",
+   "end": "2027-01-24",
+   "jobs": []
   },
   {
    "id": "js-107450",
