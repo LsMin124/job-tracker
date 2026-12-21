@@ -1,245 +1,6 @@
 {
- "updated": "2026-12-20T08:41:29+09:00",
+ "updated": "2026-12-21T09:06:07+09:00",
  "postings": [
-  {
-   "id": "js-107638",
-   "source": "jasoseol",
-   "company": "LS MnM",
-   "title": "신입/경력사원 수시채용 [영업, 생산엔지니어(제련), 설비엔지니어(기계), 경영분석(손익관리), 품질관리]",
-   "url": "https://jasoseol.com/recruit/107638",
-   "start": "2026-12-11",
-   "end": "2026-12-20",
-   "jobs": [
-    "영업",
-    "생산엔지니어(제련)"
-   ],
-   "cg": 1236,
-   "size": "대기업"
-  },
-  {
-   "id": "js-107553",
-   "source": "jasoseol",
-   "company": "경농",
-   "title": "2027년 상반기 신입사원 모집",
-   "url": "https://jasoseol.com/recruit/107553",
-   "start": "2026-12-07",
-   "end": "2026-12-20",
-   "jobs": [
-    "관리 (경농 구매)",
-    "관리 (경농 인사관리)",
-    "관리 (경농 인재개발)",
-    "영업 (경농 작물보호제, 종자, 친환경)",
-    "영업 (탑프레쉬 신선도유지제)",
-    "마케팅 (탑프레쉬 신선도유지제)",
-    "연구 (경농 생물연구)",
-    "연구 (경농 안전성연구)",
-    "연구 (경농 천연소재연구)",
-    "연구 (경농 품종상품화)",
-    "생산 (경농 생산)",
-    "생산 (경농 품질관리)",
-    "생산 (경농 생산물류)"
-   ],
-   "cg": 4291,
-   "size": "중견"
-  },
-  {
-   "id": "js-107532",
-   "source": "jasoseol",
-   "company": "동서",
-   "title": "대졸 신입사원 채용",
-   "url": "https://jasoseol.com/recruit/107532",
-   "start": "2026-12-07",
-   "end": "2026-12-20",
-   "jobs": [
-    "포장개발"
-   ],
-   "cg": 2962,
-   "size": "중견"
-  },
-  {
-   "id": "js-107521",
-   "source": "jasoseol",
-   "company": "뱅크웨어글로벌",
-   "title": "2027년 상반기 대졸신입 수시채용",
-   "url": "https://jasoseol.com/recruit/107521",
-   "start": "2026-12-07",
-   "end": "2026-12-20",
-   "jobs": [
-    "금융SW 제품 개발자",
-    "금융SW 솔루션 아키텍트",
-    "코어뱅킹 Functional Consultant"
-   ],
-   "cg": 3936,
-   "size": "기타"
-  },
-  {
-   "id": "js-107509",
-   "source": "jasoseol",
-   "company": "삼립",
-   "title": "생산 전문가 양성 과정 신입 모집",
-   "url": "https://jasoseol.com/recruit/107509",
-   "start": "2026-12-03",
-   "end": "2026-12-20",
-   "jobs": [
-    "생산전문가 양성과정"
-   ],
-   "cg": 1849,
-   "size": "중견"
-  },
-  {
-   "id": "js-107582",
-   "source": "jasoseol",
-   "company": "손해보험협회",
-   "title": "2027년 상반기 신입직원 채용",
-   "url": "https://jasoseol.com/recruit/107582",
-   "start": "2026-12-08",
-   "end": "2026-12-20",
-   "jobs": [
-    "일반사무 부문",
-    "정보보호 부문",
-    "IT개발 부문"
-   ],
-   "cg": 2611,
-   "size": "기타"
-  },
-  {
-   "id": "js-107546",
-   "source": "jasoseol",
-   "company": "쎄트렉아이",
-   "title": "2026년 12월 신입 채용, SI Future-Ship 모집",
-   "url": "https://jasoseol.com/recruit/107546",
-   "start": "2026-12-07",
-   "end": "2026-12-20",
-   "jobs": [
-    "SW - 임베디드 (학사)",
-    "SW - DBA (학사)",
-    "HW - 전자 (학사)"
-   ],
-   "cg": 3926,
-   "size": "대기업"
-  },
-  {
-   "id": "js-107607",
-   "source": "jasoseol",
-   "company": "용마로지스",
-   "title": "2026년 12월 각 부문별 신입 채용",
-   "url": "https://jasoseol.com/recruit/107607",
-   "start": "2026-12-10",
-   "end": "2026-12-20",
-   "jobs": [
-    "인사",
-    "영업전략",
-    "TPL영업",
-    "CIS(김포)",
-    "방역서비스",
-    "안성DC",
-    "신갈DC",
-    "SCM전략",
-    "택배지원"
-   ],
-   "cg": 5539,
-   "size": "중견"
-  },
-  {
-   "id": "lk-372046",
-   "source": "linkareer",
-   "company": "인팩일렉스",
-   "title": "[인팩일렉스] '26년 12월 수시채용_생산 신입",
-   "url": "https://linkareer.com/activity/372046",
-   "start": "",
-   "end": "2026-12-20",
-   "jobs": []
-  },
-  {
-   "id": "js-107667",
-   "source": "jasoseol",
-   "company": "중앙대학교병원",
-   "title": "(광명병원) 기획팀 행정직 (정규직) 모집 (2026.12)",
-   "url": "https://jasoseol.com/recruit/107667",
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "jobs": [
-    "행정-기획팀"
-   ],
-   "cg": 7443,
-   "size": "기타"
-  },
-  {
-   "id": "lk-372025",
-   "source": "linkareer",
-   "company": "한솔홈데코",
-   "title": "[한솔홈데코] 신입·경력사원 채용",
-   "url": "https://linkareer.com/activity/372025",
-   "start": "",
-   "end": "2026-12-20",
-   "jobs": []
-  },
-  {
-   "id": "js-107635",
-   "source": "jasoseol",
-   "company": "한화컴파운드",
-   "title": "2027년 상반기 신입사원 채용 (외주관리)",
-   "url": "https://jasoseol.com/recruit/107635",
-   "start": "2026-12-11",
-   "end": "2026-12-20",
-   "jobs": [
-    "외주관리"
-   ],
-   "cg": 2830,
-   "size": "대기업"
-  },
-  {
-   "id": "js-107576",
-   "source": "jasoseol",
-   "company": "현대종합금속",
-   "title": "신입사원 모집",
-   "url": "https://jasoseol.com/recruit/107576",
-   "start": "2026-12-07",
-   "end": "2026-12-20",
-   "jobs": [
-    "본사 자재부 (철강재, 배합제, 해외자재 구매)"
-   ],
-   "cg": 2190,
-   "size": "중견"
-  },
-  {
-   "id": "js-107518",
-   "source": "jasoseol",
-   "company": "현대케피코",
-   "title": "2027년 상반기 신입 채용",
-   "url": "https://jasoseol.com/recruit/107518",
-   "start": "2026-12-07",
-   "end": "2026-12-20",
-   "jobs": [
-    "기술영업(수주/가격/개발)",
-    "부품개발(구동기/센서,모듈)",
-    "구매(원가관리)",
-    "선행품질(제어기/전력변환)",
-    "품질보증(제어기/제어부품)",
-    "원가관리",
-    "자금관리",
-    "SCM(조달/납품관리)",
-    "공정기술(양산)",
-    "생산기술(제조시스템/시험설비)",
-    "제어기 회로개발",
-    "전자파(EMC) 개발",
-    "파워트레인 제어시스템 개발 및 검증",
-    "SDV차량제어 SW개발",
-    "전력변환 회로개발"
-   ],
-   "cg": 67,
-   "size": "대기업"
-  },
-  {
-   "id": "lk-371751",
-   "source": "linkareer",
-   "company": "SBS미디어넷",
-   "title": "[SBS미디어넷] 2026년 신입·경력 경제기자 채용",
-   "url": "https://linkareer.com/activity/371751",
-   "start": "",
-   "end": "2026-12-21",
-   "jobs": []
-  },
   {
    "id": "lk-371884",
    "source": "linkareer",
@@ -305,16 +66,6 @@
    "size": "기타"
   },
   {
-   "id": "srm-55676266",
-   "source": "saramin",
-   "company": "에스앤에스텍",
-   "title": "2027년 신입 및 경력사원 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55676266",
-   "start": "",
-   "end": "2026-12-21",
-   "jobs": []
-  },
-  {
    "id": "js-107496",
    "source": "jasoseol",
    "company": "한국신용정보원",
@@ -373,41 +124,11 @@
    "jobs": []
   },
   {
-   "id": "srm-55773358",
-   "source": "saramin",
-   "company": "진우엔지니어링코리아",
-   "title": "(주)진우엔지니어링코리아 관리부 신입사원 채용공고",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773358",
-   "start": "",
-   "end": "2026-12-22",
-   "jobs": []
-  },
-  {
    "id": "lk-372209",
    "source": "linkareer",
    "company": "교원그룹",
    "title": "[교원그룹] Wells 영업관리(BM) 충청권(신입)",
    "url": "https://linkareer.com/activity/372209",
-   "start": "",
-   "end": "2026-12-23",
-   "jobs": []
-  },
-  {
-   "id": "srm-55859110",
-   "source": "saramin",
-   "company": "동영해운",
-   "title": "동영해운(주) 2027년 해운업관련 신입사원 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859110",
-   "start": "",
-   "end": "2026-12-23",
-   "jobs": []
-  },
-  {
-   "id": "srm-55826075",
-   "source": "saramin",
-   "company": "비드테크",
-   "title": "2027 비드테크(BIDTECH)전자입찰연구소 신입사원 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826075",
    "start": "",
    "end": "2026-12-23",
    "jobs": []
@@ -502,6 +223,16 @@
    "cg": 1472
   },
   {
+   "id": "srm-55881070",
+   "source": "saramin",
+   "company": "(재)충청북도일자리지원센터",
+   "title": "엠티에스코퍼레이션 회로생산본부 생산운전원 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55881070",
+   "start": "",
+   "end": "2026-12-24",
+   "jobs": []
+  },
+  {
    "id": "lk-372023",
    "source": "linkareer",
    "company": "포스타입",
@@ -587,16 +318,6 @@
    ],
    "cg": 1650,
    "size": "대기업"
-  },
-  {
-   "id": "srm-55808171",
-   "source": "saramin",
-   "company": "동구바이오제약",
-   "title": "동구바이오제약 생산,공장 부문 수시채용 모집(신입&amp;경력)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808171",
-   "start": "",
-   "end": "2026-12-27",
-   "jobs": []
   },
   {
    "id": "lk-372027",
@@ -870,41 +591,11 @@
    "jobs": []
   },
   {
-   "id": "srm-55490486",
-   "source": "saramin",
-   "company": "리봄화장품",
-   "title": "[리봄화장품(주)] 사세확장에 따른 부문별 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55490486",
-   "start": "",
-   "end": "2026-12-31",
-   "jobs": []
-  },
-  {
-   "id": "srm-55865590",
-   "source": "saramin",
-   "company": "사임당화장품",
-   "title": "2026년 ㈜사임당화장품 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865590",
-   "start": "",
-   "end": "2026-12-31",
-   "jobs": []
-  },
-  {
    "id": "lk-371645",
    "source": "linkareer",
    "company": "스타쉽엔터테인먼트",
    "title": "[스타쉽엔터테인먼트] 프로덕션 담당자 채용(신입/경력)",
    "url": "https://linkareer.com/activity/371645",
-   "start": "",
-   "end": "2026-12-31",
-   "jobs": []
-  },
-  {
-   "id": "srm-55647611",
-   "source": "saramin",
-   "company": "시스원",
-   "title": "2027 신입 및 경력사원 공채",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55647611",
    "start": "",
    "end": "2026-12-31",
    "jobs": []
@@ -971,16 +662,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55768740",
-   "source": "saramin",
-   "company": "조인트유창써멀시스템",
-   "title": "[주 4일 근무제 도입] 각 부문별 신입 및 경력 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768740",
-   "start": "",
-   "end": "2026-12-31",
-   "jobs": []
-  },
-  {
    "id": "lk-372110",
    "source": "linkareer",
    "company": "코스알엑스",
@@ -1007,6 +688,20 @@
    "size": "중견"
   },
   {
+   "id": "js-107709",
+   "source": "jasoseol",
+   "company": "한국석유공업",
+   "title": "LAB BIZ팀 영업직 채용 (신입)",
+   "url": "https://jasoseol.com/recruit/107709",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "jobs": [
+    "LAB BIZ팀 연구용 시약/소모품/기기 및 랩매니저 프로(SaaS) 서비스 영업"
+   ],
+   "cg": 3762,
+   "size": "중견"
+  },
+  {
    "id": "lk-371619",
    "source": "linkareer",
    "company": "휴온스엔",
@@ -1027,11 +722,11 @@
    "jobs": []
   },
   {
-   "id": "srm-55468172",
+   "id": "srm-55727266",
    "source": "saramin",
-   "company": "지에프아이",
-   "title": "[코스닥/사세확장] 2026년 하반기 신입/경력 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55468172",
+   "company": "케이프",
+   "title": "회계팀 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727266",
    "start": "",
    "end": "2027-01-01",
    "jobs": []
@@ -1047,11 +742,11 @@
    "jobs": []
   },
   {
-   "id": "lk-372028",
-   "source": "linkareer",
+   "id": "srm-55868479",
+   "source": "saramin",
    "company": "JW홀딩스",
-   "title": "[JW홀딩스] 12월 정규직 수시채용",
-   "url": "https://linkareer.com/activity/372028",
+   "title": "[JW] 12월 정규직 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868479",
    "start": "",
    "end": "2027-01-03",
    "jobs": []
@@ -1077,16 +772,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55865972",
-   "source": "saramin",
-   "company": "디지털프론티어",
-   "title": "Application Engineer 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865972",
-   "start": "",
-   "end": "2027-01-03",
-   "jobs": []
-  },
-  {
    "id": "srm-55856427",
    "source": "saramin",
    "company": "에르모어",
@@ -1095,6 +780,23 @@
    "start": "",
    "end": "2027-01-03",
    "jobs": []
+  },
+  {
+   "id": "js-107710",
+   "source": "jasoseol",
+   "company": "엘티소재",
+   "title": "2027년 상반기 신입/경력 채용",
+   "url": "https://jasoseol.com/recruit/107710",
+   "start": "2026-12-21",
+   "end": "2027-01-03",
+   "jobs": [
+    "접합재료 (Solder) 개발",
+    "OLED 합성",
+    "OLED 소자연구",
+    "OLED 분석"
+   ],
+   "cg": 2396,
+   "size": "중견"
   },
   {
    "id": "lk-371975",
@@ -1125,6 +827,27 @@
    "start": "",
    "end": "2027-01-03",
    "jobs": []
+  },
+  {
+   "id": "js-107697",
+   "source": "jasoseol",
+   "company": "히타치하이테크코리아",
+   "title": "2027년 신입/경력 공개채용",
+   "url": "https://jasoseol.com/recruit/107697",
+   "start": "2026-12-21",
+   "end": "2027-01-03",
+   "jobs": [
+    "반도체 장비 Field Engineer",
+    "반도체 장비 Process Engineer",
+    "반도체 장비 영업",
+    "서비스 전략 기획 (사무지원)",
+    "Supply Chain Management (SCM)",
+    "경리/회계/세무/재무",
+    "재무관리 (판매회계/영업거래관리/수출통제)",
+    "인사 (채용/교육)"
+   ],
+   "cg": 10867,
+   "size": "기타"
   },
   {
    "id": "srm-55857354",
@@ -1258,36 +981,6 @@
    "size": "중견"
   },
   {
-   "id": "srm-55843933",
-   "source": "saramin",
-   "company": "에스엘에프앤씨",
-   "title": "[데님 프로모션 SL FNC] 생산관리 및 영업기획 (신입사원 모집)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843933",
-   "start": "",
-   "end": "2027-01-14",
-   "jobs": []
-  },
-  {
-   "id": "srm-55848163",
-   "source": "saramin",
-   "company": "엠케이피",
-   "title": "[평택사업장] 반도체 제조업 생산직 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848163",
-   "start": "",
-   "end": "2027-01-14",
-   "jobs": []
-  },
-  {
-   "id": "srm-55848120",
-   "source": "saramin",
-   "company": "엠케이피",
-   "title": "반도체 제조업 생산직 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848120",
-   "start": "",
-   "end": "2027-01-14",
-   "jobs": []
-  },
-  {
    "id": "lk-371863",
    "source": "linkareer",
    "company": "마크웍스",
@@ -1323,16 +1016,6 @@
    "company": "아이씨뱅큐",
    "title": "[아이씨뱅큐] 2027 상반기 공채 반도체 영업 신입 (전공무관)",
    "url": "https://linkareer.com/activity/371798",
-   "start": "",
-   "end": "2027-01-15",
-   "jobs": []
-  },
-  {
-   "id": "srm-55854649",
-   "source": "saramin",
-   "company": "엠케이피",
-   "title": "반도체 제조업 CS 대졸 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854649",
    "start": "",
    "end": "2027-01-15",
    "jobs": []
@@ -1374,16 +1057,6 @@
    ],
    "cg": 15775,
    "size": "중견"
-  },
-  {
-   "id": "srm-55856789",
-   "source": "saramin",
-   "company": "인바이오",
-   "title": "인바이오(주) 2027년 상반기 신입/경력 공개 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856789",
-   "start": "",
-   "end": "2027-01-24",
-   "jobs": []
   },
   {
    "id": "js-107450",
@@ -1536,6 +1209,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55888543",
+   "source": "saramin",
+   "company": "삼양화학산업",
+   "title": "(정규직)  기술 연구소 신입사원 모집합니다",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55888543",
+   "start": "",
+   "end": "2027-02-19",
+   "jobs": []
+  },
+  {
    "id": "srm-55834966",
    "source": "saramin",
    "company": "성풍이앤에이",
@@ -1621,6 +1304,16 @@
    "company": "로브로스",
    "title": "[로브로스] [하드웨어팀] Humanoid Robotics Engineer – Mechanical Design",
    "url": "https://linkareer.com/activity/371575",
+   "start": "",
+   "end": "2027-03-16",
+   "jobs": []
+  },
+  {
+   "id": "lk-371537",
+   "source": "linkareer",
+   "company": "로브로스",
+   "title": "[로브로스] 하드웨어팀 Humanoid Robotics Engineer – Dexterous Hands",
+   "url": "https://linkareer.com/activity/371537",
    "start": "",
    "end": "2027-03-16",
    "jobs": []
