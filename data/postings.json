@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:01:04+09:00",
+ "updated": "2026-12-26T09:49:34+09:00",
  "postings": [
   {
    "id": "lk-373302",
@@ -515,6 +515,26 @@
    "size": "중견"
   },
   {
+   "id": "srm-55865972",
+   "source": "saramin",
+   "company": "디지털프론티어",
+   "title": "Application Engineer 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865972",
+   "start": "",
+   "end": "2027-01-03",
+   "jobs": []
+  },
+  {
+   "id": "srm-55925204",
+   "source": "saramin",
+   "company": "비티젠",
+   "title": "동아쏘시오그룹 비티젠 2027년도 1월 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55925204",
+   "start": "",
+   "end": "2027-01-03",
+   "jobs": []
+  },
+  {
    "id": "js-107764",
    "source": "jasoseol",
    "company": "삼천리",
@@ -1016,6 +1036,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55490486",
+   "source": "saramin",
+   "company": "리봄화장품",
+   "title": "[리봄화장품(주)] 사세확장에 따른 부문별 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55490486",
+   "start": "",
+   "end": "2027-01-10",
+   "jobs": []
+  },
+  {
    "id": "lk-373058",
    "source": "linkareer",
    "company": "삼보모터스",
@@ -1117,6 +1147,26 @@
    "size": "중견"
   },
   {
+   "id": "srm-55848163",
+   "source": "saramin",
+   "company": "엠케이피",
+   "title": "[평택사업장] 반도체 제조업 생산직 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848163",
+   "start": "",
+   "end": "2027-01-14",
+   "jobs": []
+  },
+  {
+   "id": "srm-55848120",
+   "source": "saramin",
+   "company": "엠케이피",
+   "title": "반도체 제조업 생산직 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848120",
+   "start": "",
+   "end": "2027-01-14",
+   "jobs": []
+  },
+  {
    "id": "lk-373584",
    "source": "linkareer",
    "company": "종근당",
@@ -1151,6 +1201,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55896138",
+   "source": "saramin",
+   "company": "해강산업",
+   "title": "해강산업(주) 2027년 상반기 정규직 공개채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896138",
+   "start": "",
+   "end": "2027-01-15",
+   "jobs": []
+  },
+  {
    "id": "lk-373456",
    "source": "linkareer",
    "company": "동진쎄미켐",
@@ -1168,16 +1228,6 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864886",
    "start": "",
    "end": "2027-01-17",
-   "jobs": []
-  },
-  {
-   "id": "srm-55904899",
-   "source": "saramin",
-   "company": "산마을",
-   "title": "(주)산마을 식품회사 영업부 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55904899",
-   "start": "",
-   "end": "2027-01-21",
    "jobs": []
   },
   {
@@ -1266,6 +1316,26 @@
    "url": "https://linkareer.com/activity/373336",
    "start": "",
    "end": "2027-01-23",
+   "jobs": []
+  },
+  {
+   "id": "srm-55934079",
+   "source": "saramin",
+   "company": "엠케이피",
+   "title": "반도체 제조업 품질검사원(QC) 생산직 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55934079",
+   "start": "",
+   "end": "2027-01-25",
+   "jobs": []
+  },
+  {
+   "id": "lk-373686",
+   "source": "linkareer",
+   "company": "지구자동화",
+   "title": "자동화 설비 개발·조립·셋팅 엔지니어 모집 (신입·경력)",
+   "url": "https://linkareer.com/activity/373686",
+   "start": "",
+   "end": "2027-01-25",
    "jobs": []
   },
   {
