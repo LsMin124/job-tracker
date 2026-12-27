@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-26T09:49:34+09:00",
+ "updated": "2026-12-27T09:18:25+09:00",
  "postings": [
-  {
-   "id": "lk-373302",
-   "source": "linkareer",
-   "company": "코스맥스",
-   "title": "[코스맥스] 품질본부 신입사원 채용",
-   "url": "https://linkareer.com/activity/373302",
-   "start": "",
-   "end": "2026-12-26",
-   "jobs": []
-  },
   {
    "id": "js-107653",
    "source": "jasoseol",
@@ -57,16 +47,6 @@
    ],
    "cg": 1650,
    "size": "대기업"
-  },
-  {
-   "id": "srm-55808171",
-   "source": "saramin",
-   "company": "동구바이오제약",
-   "title": "동구바이오제약 생산,공장 부문 수시채용 모집(신입&amp;경력)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808171",
-   "start": "",
-   "end": "2026-12-27",
-   "jobs": []
   },
   {
    "id": "lk-373445",
@@ -902,11 +882,11 @@
    "jobs": []
   },
   {
-   "id": "lk-373068",
-   "source": "linkareer",
+   "id": "srm-55808843",
+   "source": "saramin",
    "company": "한국남동발전",
-   "title": "[한국남동발전] 2027년 신입사원 채용 공고",
-   "url": "https://linkareer.com/activity/373068",
+   "title": "2027년 한국남동발전(주) 신입사원 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808843",
    "start": "",
    "end": "2027-01-06",
    "jobs": []
@@ -1147,26 +1127,6 @@
    "size": "중견"
   },
   {
-   "id": "srm-55848163",
-   "source": "saramin",
-   "company": "엠케이피",
-   "title": "[평택사업장] 반도체 제조업 생산직 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848163",
-   "start": "",
-   "end": "2027-01-14",
-   "jobs": []
-  },
-  {
-   "id": "srm-55848120",
-   "source": "saramin",
-   "company": "엠케이피",
-   "title": "반도체 제조업 생산직 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55848120",
-   "start": "",
-   "end": "2027-01-14",
-   "jobs": []
-  },
-  {
    "id": "lk-373584",
    "source": "linkareer",
    "company": "종근당",
@@ -1201,16 +1161,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55896138",
-   "source": "saramin",
-   "company": "해강산업",
-   "title": "해강산업(주) 2027년 상반기 정규직 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896138",
-   "start": "",
-   "end": "2027-01-15",
-   "jobs": []
-  },
-  {
    "id": "lk-373456",
    "source": "linkareer",
    "company": "동진쎄미켐",
@@ -1221,23 +1171,23 @@
    "jobs": []
   },
   {
-   "id": "srm-55864886",
+   "id": "srm-55718829",
    "source": "saramin",
-   "company": "디아이동일청주알루미늄사업장",
-   "title": "알루미늄 사업부분 청주공장 신입사원 모집",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864886",
+   "company": "이제너두",
+   "title": "2026년 이제너두(주) 하반기 수시 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55718829",
    "start": "",
    "end": "2027-01-17",
    "jobs": []
   },
   {
-   "id": "srm-55901403",
+   "id": "srm-55920304",
    "source": "saramin",
-   "company": "인피세라",
-   "title": "세라믹(신소재/재료) 공학 전공 신입 사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901403",
+   "company": "진우엔지니어링코리아",
+   "title": "(주)진우엔지니어링코리아 신입사원 채용공고",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55920304",
    "start": "",
-   "end": "2027-01-21",
+   "end": "2027-01-17",
    "jobs": []
   },
   {
@@ -1319,13 +1269,13 @@
    "jobs": []
   },
   {
-   "id": "srm-55934079",
+   "id": "srm-55856789",
    "source": "saramin",
-   "company": "엠케이피",
-   "title": "반도체 제조업 품질검사원(QC) 생산직 신입사원 채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55934079",
+   "company": "인바이오",
+   "title": "인바이오(주) 2027년 상반기 신입/경력 공개 채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856789",
    "start": "",
-   "end": "2027-01-25",
+   "end": "2027-01-24",
    "jobs": []
   },
   {
