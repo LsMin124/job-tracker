@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:46:16+09:00",
+ "updated": "2027-01-02T10:47:46+09:00",
  "postings": [
   {
    "id": "js-107755",
@@ -542,11 +542,31 @@
    "jobs": []
   },
   {
-   "id": "srm-55964192",
-   "source": "saramin",
+   "id": "lk-374891",
+   "source": "linkareer",
    "company": "깨끗한나라",
-   "title": "[깨끗한나라] 2027년 1월 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964192",
+   "title": "[깨끗한나라] [Prof팀] ’27년 1월 HL사업부 Prof팀 정규직 사원 모집(신입)",
+   "url": "https://linkareer.com/activity/374891",
+   "start": "",
+   "end": "2027-01-10",
+   "jobs": []
+  },
+  {
+   "id": "lk-374812",
+   "source": "linkareer",
+   "company": "깨끗한나라",
+   "title": "[깨끗한나라] '27년 1월 구매부문 구매2팀 정규직 사원 모집(신입/경력)",
+   "url": "https://linkareer.com/activity/374812",
+   "start": "",
+   "end": "2027-01-10",
+   "jobs": []
+  },
+  {
+   "id": "lk-374688",
+   "source": "linkareer",
+   "company": "깨끗한나라",
+   "title": "[깨끗한나라] 구매부문 ​구매2팀 ​정규직 사원 ​채용(신입/경력)",
+   "url": "https://linkareer.com/activity/374688",
    "start": "",
    "end": "2027-01-10",
    "jobs": []
@@ -567,16 +587,6 @@
    "company": "동구전자",
    "title": "[(주)동구전자] 각 부문별 신입 및 경력 채용",
    "url": "https://linkareer.com/activity/374513",
-   "start": "",
-   "end": "2027-01-10",
-   "jobs": []
-  },
-  {
-   "id": "srm-55922213",
-   "source": "saramin",
-   "company": "동방",
-   "title": "각 부문 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55922213",
    "start": "",
    "end": "2027-01-10",
    "jobs": []
@@ -630,11 +640,11 @@
    "jobs": []
   },
   {
-   "id": "srm-55965220",
-   "source": "saramin",
+   "id": "lk-374883",
+   "source": "linkareer",
    "company": "셀트리온제약",
-   "title": "㈜셀트리온제약 신입/경력 수시채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965220",
+   "title": "[셀트리온제약] 연구소 분야별 신입채용",
+   "url": "https://linkareer.com/activity/374883",
    "start": "",
    "end": "2027-01-10",
    "jobs": []
@@ -685,16 +695,6 @@
    "company": "태준제약",
    "title": "[태준제약] 26.12 생산1팀 채용 (일회용 점안제 생산)",
    "url": "https://linkareer.com/activity/374288",
-   "start": "",
-   "end": "2027-01-10",
-   "jobs": []
-  },
-  {
-   "id": "srm-55913903",
-   "source": "saramin",
-   "company": "투썸플레이스",
-   "title": "[투썸플레이스] 2027년 1차 투썸플레이스 &amp; 밴루엔 점포직군 신입/경력사원(정규직 매니저) 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55913903",
    "start": "",
    "end": "2027-01-10",
    "jobs": []
@@ -787,16 +787,6 @@
    ],
    "cg": 183,
    "size": "대기업"
-  },
-  {
-   "id": "srm-55890457",
-   "source": "saramin",
-   "company": "엠에스홀딩스",
-   "title": "[MS홀딩스] 총무/회계 및 공산 · 농산 · 축산 신입 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890457",
-   "start": "",
-   "end": "2027-01-11",
-   "jobs": []
   },
   {
    "id": "lk-374701",
@@ -1202,16 +1192,6 @@
    "jobs": []
   },
   {
-   "id": "srm-55896138",
-   "source": "saramin",
-   "company": "해강산업",
-   "title": "해강산업(주) 2027년 상반기 정규직 공개채용",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896138",
-   "start": "",
-   "end": "2027-01-15",
-   "jobs": []
-  },
-  {
    "id": "lk-374702",
    "source": "linkareer",
    "company": "LS메카피온",
@@ -1236,6 +1216,16 @@
    ],
    "cg": 321,
    "size": "중견"
+  },
+  {
+   "id": "srm-55864886",
+   "source": "saramin",
+   "company": "디아이동일청주알루미늄사업장",
+   "title": "알루미늄 사업부분 청주공장 신입사원 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864886",
+   "start": "",
+   "end": "2027-01-17",
+   "jobs": []
   },
   {
    "id": "srm-55718829",
@@ -1428,6 +1418,16 @@
    "jobs": []
   },
   {
+   "id": "srm-55972927",
+   "source": "saramin",
+   "company": "덕산테코피아",
+   "title": "각 사업부별 우수인재 수시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972927",
+   "start": "",
+   "end": "2027-01-31",
+   "jobs": []
+  },
+  {
    "id": "lk-374385",
    "source": "linkareer",
    "company": "링커리어",
@@ -1567,6 +1567,26 @@
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55941712",
    "start": "",
    "end": "2027-02-28",
+   "jobs": []
+  },
+  {
+   "id": "srm-55964966",
+   "source": "saramin",
+   "company": "위즈코리아",
+   "title": "㈜위즈코리아 '27년 상반기 정기 채용 신입/경력 사원 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964966",
+   "start": "",
+   "end": "2027-02-28",
+   "jobs": []
+  },
+  {
+   "id": "srm-55974135",
+   "source": "saramin",
+   "company": "알레르망",
+   "title": "[알레르망] 2027년 상반기 수시 채용 모집",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974135",
+   "start": "",
+   "end": "2027-03-01",
    "jobs": []
   },
   {
